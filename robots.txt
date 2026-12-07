@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jeju-tutoring.co.kr/sitemap.xml
